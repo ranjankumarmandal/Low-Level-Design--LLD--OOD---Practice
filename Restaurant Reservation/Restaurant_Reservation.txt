@@ -1,5 +1,8 @@
 Functional Requirement:
 ------------------------
+- One reservation uses one table; tables are not combined.
+- The caller provides the start and end times.
+- Customers can cancel reservations. For now, we will keep everything in memory and leave out authentication.
 
 Core Entities:
 ---------------
