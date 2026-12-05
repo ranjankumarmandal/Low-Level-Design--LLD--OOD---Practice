@@ -1,5 +1,9 @@
 Functional Requirement:
 -----------------------
+- Customers earn one point per whole dollar spent.
+- Redemption simply deducts a requested number of points, rewards and expiration are out of scope for now.
+- A purchase has a unique ID and can award points only once.
+- Let's focus on in-memory implementation, instead of a DB service
 
 Core Entities:
 --------------
