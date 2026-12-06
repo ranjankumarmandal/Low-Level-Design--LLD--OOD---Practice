@@ -1,5 +1,9 @@
 Functional Requirement:
 ------------------------
+- We will start with equal splits among registered users.
+- Any registered users can share an expense; we don't need groups yet.
+- We will support payments that reduce on existing debt.
+- We will store money as integer cents to avoid floating-point rounding errors.
 
 Core Entities:
 --------------
