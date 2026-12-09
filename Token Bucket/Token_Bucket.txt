@@ -1,5 +1,8 @@
 Functional Requirement:
 -----------------------
+- We are designing one bucket; a caller can create a bucket per user if needed.
+- A request can consume one or more whole tokens.
+- The bucket much be thread-safe. It starts full and refills at a fixed rate.
 
 Core Entities:
 --------------
