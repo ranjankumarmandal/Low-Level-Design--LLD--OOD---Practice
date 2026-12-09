@@ -6,6 +6,8 @@ Functional Requirement:
 
 Core Entities:
 --------------
+- TokenBucket
+- TokenBucketTest
 
 Responsibility of Entities:
 ---------------------------
