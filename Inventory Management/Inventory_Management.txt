@@ -1,11 +1,13 @@
 Functional Requirement:
 -----------------------
 - We are managing one location.
-- A sale immeditely reduces stock, reservations are out of scope.
+- A sale immediately reduces stock, reservations are out of scope.
 - This is an in-memory design for now, so persistance is out of scope.
 
 Core Entities:
 --------------
+- Product
+- InventoryManager
 
 Responsibility of Entities:
 ----------------------------
